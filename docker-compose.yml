@@ -1,6 +1,28 @@
 
 services:
-  web:
-    build: .
+  web22:
+    build:
+      context: .
+      args:
+        NODE_VERSION: "22"
+    image: node-express-app:node22
     ports:
       - "8080:3000"
+
+  web20:
+    build:
+      context: .
+      args:
+        NODE_VERSION: "20"
+    image: node-express-app:node20
+    ports:
+      - "8081:3000"
+
+  web18:
+    build:
+      context: .
+      args:
+        NODE_VERSION: "18"
+    image: node-express-app:node18
+    ports:
+      - "8082:3000"

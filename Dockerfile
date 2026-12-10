@@ -1,5 +1,6 @@
 
-FROM node:22
+ARG NODE_VERSION=22
+FROM node:${NODE_VERSION}
 
 WORKDIR /app
 
